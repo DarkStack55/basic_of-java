@@ -1,5 +1,5 @@
-//import java.util.*;
-//public class devision{
+// import java.util.*;
+// public class devision{
 //    public static void main(String[] args) {
 //        System.out.println("enter a a number :");
 //        Scanner sc = new Scanner(System.in);
@@ -11,4 +11,4 @@
 //            System.out.println("OOPs not satisfied ");
 //        }
 //    }
-//}
+// }

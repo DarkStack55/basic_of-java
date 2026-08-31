@@ -1,2 +1,2 @@
-public class trianglis {
-}
+// public class trianglis {
+// }
